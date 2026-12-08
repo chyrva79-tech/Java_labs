@@ -1,0 +1,6 @@
+5
+true -6
+true 0
+false 5
+false 8
+abc 10

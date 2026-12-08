@@ -1,0 +1,10 @@
+=== Part 1 (input.txt) ===
+Input: b = true, i = -6
+Result = -16
+
+=== Part 2 (config.txt) ===
+Set #1 (b = true, i = -6): Result = -16
+Set #2 (b = true, i = 0): Result = 1
+Set #3 (b = false, i = 5): Result = 4
+Set #4 (b = false, i = 8): Result = 18
+Set #5: Error - invalid boolean value.
